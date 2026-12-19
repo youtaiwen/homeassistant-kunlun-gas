@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "昆仑燃气",
+        "description": "当前支持已验证的甘肃昆仑燃气快捷查询。户号会发送给中国石油燃气服务接口。",
+        "data": {
+          "name": "名称",
+          "user_code": "燃气户号"
+        }
+      }
+    },
+    "error": {
+      "invalid_account": "户号或地区不匹配，请核对户号。",
+      "cannot_connect": "暂时无法连接燃气服务，请稍后重试。"
+    },
+    "abort": {
+      "already_configured": "这个户号已经添加。"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "meter_type": { "name": "燃气表类型" },
+      "remote_meter_balance": { "name": "表端余额" },
+      "remote_meter_last_communication": { "name": "燃气表最后通信时间" },
+      "last_reading_time": { "name": "最后抄表时间" },
+      "amount_due": { "name": "应缴金额" },
+      "account_balance": { "name": "账户余额" },
+      "previous_balance": { "name": "期初余额" },
+      "average_price": { "name": "平均单价" },
+      "overdue": { "name": "是否欠费" },
+      "gas_fee": { "name": "燃气费用" },
+      "gas_volume": { "name": "燃气用量" },
+      "payment_permitted": { "name": "是否允许缴费" },
+      "remote_transmission": { "name": "是否远传" }
+    }
+  }
+}

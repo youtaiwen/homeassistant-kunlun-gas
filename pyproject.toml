@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kunlun-gas"
+version = "0.1.0"
+description = "Async Python client and Home Assistant integration for Kunlun Gas (Gansu quick query)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "youtaiwen" }]
+keywords = ["kunlun-gas", "home-assistant", "petrochina", "gansu"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Framework :: AsyncIO",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = ["aiohttp>=3.9,<4"]
+
+[tool.setuptools]
+packages = ["kunlun_gas"]
+package-dir = { kunlun_gas = "custom_components/kunlun_gas/clientlib" }
+
+[tool.setuptools.package-data]
+kunlun_gas = ["py.typed"]
